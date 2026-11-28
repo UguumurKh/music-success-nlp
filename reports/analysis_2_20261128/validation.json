@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "checks": [
+    "historical tree hashes unchanged",
+    "historical verifier read-only redirection",
+    "source hash",
+    "saved output and executed code hashes",
+    "identical IDs/outcomes/groups/folds",
+    "historical LR score identity",
+    "one OOF prediction per configuration/record",
+    "training-fold weights",
+    "XGBoost weighting-only parameter difference",
+    "aggregate recomputation",
+    "independent confusion identities",
+    "all required aggregates",
+    "private outputs ignored"
+  ],
+  "unittest_returncode": 0,
+  "runtime_checks": [
+    "training-only vocabulary/IDF",
+    "reconstructed NMF components match historical",
+    "test transform reproduces historical full LR scores",
+    "no group overlap",
+    "training medians/scaler counts",
+    "no LR convergence warnings"
+  ]
+}
