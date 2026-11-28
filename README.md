@@ -1,10 +1,46 @@
 # Do Lyrics Matter for Music Success?
 
-The latest presentation comparison includes centered PCA (eleven model families).
+## Latest completed stage: Analysis 2 (28 November 2026)
+
+Analysis 2 asks whether lyric-derived features improve Billboard Top-10
+prediction beyond audio among our matched Billboard-charting records. The
+analytical scope is frozen: four classifier configurations, three feature sets,
+the unchanged eligible sample and five saved grouped folds.
+
+Verified findings (AP is the equal-fold mean):
+
+- Lyrics improve observed mean AP across all four classifier configurations.
+- Full historical logistic regression AP: **0.287331** (reused verified predictions).
+- Full XGBoost AP: **0.297460**; full weighted XGBoost AP: **0.299968**.
+- Class weighting substantially increases recall at threshold 0.5, alongside
+  additional false positives. Increased recall alone does not establish better ranking.
+- Fixed-budget performance does not uniformly favour XGBoost.
+
+These are descriptive predictive comparisons, not causal findings or significance
+tests. Complete-credit groups can share performers; reused development folds
+limit generalization claims.
+
+- [Analysis 2 report](reports/analysis_2_20261128/report.md)
+- [Methods](reports/analysis_2_20261128/methods.md)
+- [Reproduction instructions](reports/analysis_2_20261128/reproduction.md)
+- [12-minute presentation outline](reports/analysis_2_20261128/presentation_12_minutes.md)
+- [Validation results](reports/analysis_2_20261128/validation_results.md)
+- [Aggregate tables](reports/analysis_2_20261128/tables/)
+- [Presentation figures](reports/analysis_2_20261128/figures/)
+- [Publication readiness and exact staging instructions](reports/analysis_2_20261128/PUBLICATION_READINESS.md)
+
+Private runs, predictions, fitted models and submission ZIPs stay outside Git.
+The personal learning guide is excluded from the recommended publication list.
+No new analytical experiments are authorized; the commands in historical
+documentation below are retained for provenance, not as instructions to rerun.
+
+## Historical Preprocessing II documentation
+
+The historical presentation comparison includes centered PCA (eleven model families).
 See the [final teammate handover](HANDOVER_PREPROCESSING_II.md) for authoritative
 v3 reports, private OneDrive transfer folders and reproduction/path requirements.
 
-## Current update: Preprocessing II (15 November 2026)
+### Preprocessing II update (15 November 2026)
 
 The project now includes matched 2000–2022 data and an executed nine-family
 grouped prediction analysis. The Phase 2A documentation below is historical.

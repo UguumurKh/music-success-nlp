@@ -1,0 +1,13 @@
+model,comparison,mean_ap_difference,interpretation
+LR,B-A,0.030310349807595227,added lyric features
+LR,C-A,0.05396574773450086,added lyric features
+LR,C-B,0.02365539792690563,joint cumulative SD + NMF
+Weighted LR,B-A,0.028317327301620093,added lyric features
+Weighted LR,C-A,0.05027269131468434,added lyric features
+Weighted LR,C-B,0.02195536401306425,joint cumulative SD + NMF
+XGBoost,B-A,0.03169951892676631,added lyric features
+XGBoost,C-A,0.060079156495451425,added lyric features
+XGBoost,C-B,0.028379637568685112,joint cumulative SD + NMF
+Weighted XGBoost,B-A,0.0306483890925745,added lyric features
+Weighted XGBoost,C-A,0.06088941387845842,added lyric features
+Weighted XGBoost,C-B,0.03024102478588392,joint cumulative SD + NMF

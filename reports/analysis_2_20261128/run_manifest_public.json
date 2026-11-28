@@ -1,0 +1,76 @@
+{
+  "source_sha256": "2fae233f34a3c9b45a9f15be65f8d6f11511d812357dbd63be57968602c52e20",
+  "n": 6385,
+  "positives": 984,
+  "groups": 2159,
+  "pooled_prevalence": 0.15411119812059515,
+  "mean_fold_dummy_ap": 0.1541013655751351,
+  "software": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "polars": "2.0.0",
+    "matplotlib": "3.11.2",
+    "xgboost": "3.4.1",
+    "vaderSentiment": "3.3.2",
+    "threadpoolctl": "3.7.0"
+  },
+  "python": "3.12.14",
+  "git_base": "841e51b0c660c087accaa8fbc190a551f3a1111e",
+  "xgb": {
+    "objective": "binary:logistic",
+    "n_estimators": 200,
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 1,
+    "reg_lambda": 1,
+    "reg_alpha": 0,
+    "tree_method": "hist",
+    "eval_metric": "logloss",
+    "scale_pos_weight": 1,
+    "random_state": 42,
+    "n_jobs": 4
+  },
+  "thresholds": [
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "budget": 0.15,
+  "budget_rounding": "ceil within fold; ties ascending numeric record ID",
+  "code_sha256": {
+    "src\\20_analysis_2.py": "3ecaa3ab102e46d7aee12a8db4b0301297eadd149758ac0cdc0b576abfc0dfd8",
+    "src\\12_topics_and_top10_prediction.py": "276efb06805f35eda61df3654687448b969e4cce240931682750450e66600ecf",
+    "src\\14_preprocessing_ii_analysis.py": "cec15e169c6b2f58007613fbbf71d3471a157d2addf3277cbdb684935ff5d6a8",
+    "src\\17_analysis_1.py": "a2957c5734538a6c40d39126108a0e4325744629b63dfa81426be2fc0808b998",
+    "src\\music_success_nlp\\__init__.py": "ba5534d837f5570fce48e593418cda3da7e292886ffd8a163e0d2661434b66ab",
+    "src\\music_success_nlp\\analysis_delivery.py": "dd248441e0a97aa73e5d27320ecb2eb336b7ca5dd65a5ede6b3419d98d7d5a35",
+    "src\\music_success_nlp\\cumulative_sentiment.py": "dfd0e420ecf8904a389114f90253bc4533ca9af567b90a328ab11728d7d1222d",
+    "src\\music_success_nlp\\normalization.py": "99522c50317937cd1568f862e487b32a49b1f71902667ea116944aa82d80a967",
+    "src\\music_success_nlp\\preprocessing_ii.py": "08df3910c8b48cc7f41ccc6a9bb6d84f2c7d7cdb4273e34527695921e471f032"
+  },
+  "private_input_requirements": [
+    "frozen preprocessing v2",
+    "frozen PCA v3",
+    "complete Analysis 1 v1 run",
+    "corrected source parquet"
+  ],
+  "aggregate_sha256": {
+    "tables/model_comparison.csv": "0e4beeba51e2cb816588c94bdec8bc471b49ce46c053d80af3589024ea23f054",
+    "tables/fold_metrics.csv": "2828cbec175f3a50146dcec5ddadcb034fd8bc3542f0d768f93db8e466668729",
+    "tables/incremental_lyrics_value.csv": "556eed4a1243a8041160d9e6600fc299a96d441e4857b9614f4969d9a135262d",
+    "tables/weighting_comparison.csv": "5dfb6aeb870376dcabe67bef89632476976c1583bc796632bb236fc9f3c20e3e",
+    "tables/confusion_matrices.csv": "399a835dd357da64e8232fc21ec4ead90865f7b1adc61e17536a3514ccc84d9f",
+    "tables/threshold_comparison.csv": "0c48a9bfba29088bc6b13e8e8ec805b87cff3474fb87986a711f4038425932f0",
+    "tables/fixed_budget_comparison.csv": "514680e693ddc9b180c28389c94f2ad6d5124551d5e08bb464a21c7055bc05a2",
+    "tables/fold_class_weights.csv": "eedd75a35e8040ddf3e8bceeb76ad9cca20e9e0fc7c5a2092e218508d2eaaba4",
+    "tables/experiment_settings.csv": "e3c53bbba9d38baf7cec24526c01e4c029ebab1ac0dc4777145f180c7769def5",
+    "tables/nonlinearity_comparison.csv": "955dc6a08d8791c5d701c408b5f00ccb0a496abcc662999ca92c8b916c0ffff6",
+    "tables/dummy_reference.csv": "d3492592294d186cf8cbbdb5b75dd2a200cd17c4accc2e8005e546a898200d1f"
+  }
+}

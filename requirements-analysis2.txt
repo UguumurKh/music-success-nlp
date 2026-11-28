@@ -1,0 +1,14 @@
+# Additive environment for Analysis 2; historical pyproject.toml/uv.lock unchanged.
+# Python 3.12.14. Install with: uv pip install -r requirements-analysis2.txt
+numpy==2.5.4
+scipy==1.18.1
+scikit-learn==1.9.1
+polars==2.0.0
+pyarrow==26.0.0
+matplotlib==3.11.2
+vadersentiment==3.3.2
+threadpoolctl==3.7.0
+xgboost==3.4.1
+langdetect==1.0.9
+unidecode==1.4.0
+rapidfuzz==3.14.6
