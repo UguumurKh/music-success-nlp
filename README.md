@@ -1,6 +1,60 @@
 # Do Lyrics Matter for Music Success?
 
-## Latest completed stage: Analysis 2 (28 November 2026)
+## Confirmed dataset sources
+
+The following source URLs were recovered from the project's historical Data
+Summary and confirmed by the project owner on 5 December 2026:
+
+| Historical local input | Confirmed source |
+| --- | --- |
+| `songs_with_attributes_and_lyrics.csv` | [Spotify songs with attributes and lyrics](https://www.kaggle.com/datasets/bwandowando/spotify-songs-with-attributes-and-lyrics) |
+| `hot100.csv` | [Billboard Hot 100](https://www.kaggle.com/datasets/ludmin/billboard) |
+| `grammies_v4.csv` | [Grammy winners and nominees from 1965 to 2024](https://www.kaggle.com/datasets/johnpendenque/grammy-winners-and-nominees-from-1965-to-2024) |
+
+These URLs identify the source pages, not the original downloaded versions or
+redistribution permissions. The frozen analysis remains the same 6,385 eligible
+records (984 Top-10 outcomes), selected by first chart appearance in 2000–2022,
+with unchanged saved folds. Current page titles or downloads do not redefine
+historical coverage. See [final data provenance](DATA_PROVENANCE.md) for the
+version, coverage and permissions boundaries. Databases, lyrics, private
+predictions, fitted models and ZIP archives remain outside Git.
+
+## Latest completed stage: Final Project (5 December 2026)
+
+The final project restores comparable unweighted logistic-regression baselines
+and interprets their coefficients on the same 6,385 records and five saved folds.
+
+| Model | Equal-fold mean AP | Equal-fold mean ROC-AUC |
+| --- | ---: | ---: |
+| Dummy | 0.154101 | 0.500000 |
+| Audio only (10 predictors) | 0.233365 | 0.628082 |
+| Simple lyrics only (3) | 0.249528 | 0.647030 |
+| NMF only (10) | 0.188440 | 0.549183 |
+| All lyrics only (14) | 0.271082 | 0.664414 |
+| Audio + all lyrics (24) | 0.287331 | 0.681300 |
+
+Combined-model odds ratios per training-fold standard deviation are 1.636 for
+log lyric length, 1.318 for recurring-line fraction, 1.333 for danceability and
+0.773 for energy (geometric means across folds). Sentiment coefficients are
+near zero. These are regularized conditional predictive associations, not causal
+effects or probability changes. Fold ranges describe variation, not confidence
+intervals; independently fitted NMF axes are not averaged by component number.
+
+- [Consolidated research evidence](FINAL_RESEARCH_EVIDENCE.md)
+- [Baseline figure](final_research_evidence/baseline_comparison.png) and
+  [exact results](final_research_evidence/baseline_comparison.csv)
+- [Coefficient figure](final_research_evidence/coefficient_plot.png) and
+  [interpretations](final_research_evidence/coefficient_interpretation.md)
+- [Analytical settings](final_research_evidence/analytical_settings.md) and
+  [completed validation](final_research_evidence/validation_results.md)
+
+Only the missing all-lyrics model was newly evaluated; audio fits were
+reconstructed solely for coefficients and full-model fits recovered. Historical
+results and preprocessing remain frozen. No analyses or tests were rerun for
+GitHub publication. Source URLs are confirmed; downloaded versions and data
+redistribution permissions remain unresolved as documented above.
+
+## Historical Analysis 2 (28 November 2026)
 
 Analysis 2 asks whether lyric-derived features improve Billboard Top-10
 prediction beyond audio among our matched Billboard-charting records. The

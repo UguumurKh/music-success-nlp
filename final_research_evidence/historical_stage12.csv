@@ -1,0 +1,21 @@
+model,fold,n,ap,roc_auc,specification
+Dummy,3,1280,0.1546875,0.5,Stage 12 old tokenizer/corrected text; separate from final 14-lyric model
+Dummy,5,1271,0.15263571990558616,0.5,Stage 12 old tokenizer/corrected text; separate from final 14-lyric model
+Dummy,2,1289,0.15748642358417378,0.5,Stage 12 old tokenizer/corrected text; separate from final 14-lyric model
+Dummy,1,1273,0.15318146111547526,0.5,Stage 12 old tokenizer/corrected text; separate from final 14-lyric model
+Dummy,4,1272,0.15251572327044025,0.5,Stage 12 old tokenizer/corrected text; separate from final 14-lyric model
+Audio,3,1280,0.24830600902225958,0.6148219720308445,Stage 12 old tokenizer/corrected text; separate from final 14-lyric model
+Audio,5,1271,0.20819037101138774,0.619647933836832,Stage 12 old tokenizer/corrected text; separate from final 14-lyric model
+Audio,2,1289,0.23566660568057066,0.6433379600649557,Stage 12 old tokenizer/corrected text; separate from final 14-lyric model
+Audio,1,1273,0.23746405292680564,0.6079824936967794,Stage 12 old tokenizer/corrected text; separate from final 14-lyric model
+Audio,4,1272,0.2371970665695228,0.6546200485817569,Stage 12 old tokenizer/corrected text; separate from final 14-lyric model
+Topics,3,1280,0.19869730310315434,0.5866731081610934,Stage 12 old tokenizer/corrected text; separate from final 14-lyric model
+Topics,5,1271,0.17865168666295128,0.5411174606821162,Stage 12 old tokenizer/corrected text; separate from final 14-lyric model
+Topics,2,1289,0.18333750868806797,0.523142730134538,Stage 12 old tokenizer/corrected text; separate from final 14-lyric model
+Topics,1,1273,0.18930035148550564,0.5494457923029351,Stage 12 old tokenizer/corrected text; separate from final 14-lyric model
+Topics,4,1272,0.19574250847196528,0.5731977889562573,Stage 12 old tokenizer/corrected text; separate from final 14-lyric model
+Audio + topics,3,1280,0.2693363086903944,0.6524300304337273,Stage 12 old tokenizer/corrected text; separate from final 14-lyric model
+Audio + topics,5,1271,0.2236076189570896,0.6197771587743732,Stage 12 old tokenizer/corrected text; separate from final 14-lyric model
+Audio + topics,2,1289,0.245358641000691,0.6469032650210017,Stage 12 old tokenizer/corrected text; separate from final 14-lyric model
+Audio + topics,1,1273,0.26032907817977796,0.6471100328243186,Stage 12 old tokenizer/corrected text; separate from final 14-lyric model
+Audio + topics,4,1272,0.26493715840428667,0.6747078400244821,Stage 12 old tokenizer/corrected text; separate from final 14-lyric model
