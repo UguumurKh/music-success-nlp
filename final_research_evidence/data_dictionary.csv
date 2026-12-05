@@ -1,0 +1,31 @@
+field,dtype,role,unit,definition,missing_count,scaling
+billboard_source_row,UInt32,identifier,see definition,Stable existing Billboard song-artist source row; not a predictor.,0,Not standardized
+top10,Int8,outcome,see definition,1 if observed peak_rank <= 10; otherwise 0.,0,Not standardized
+peak_rank,Int64,outcome audit only,see definition,Minimum observed Hot 100 rank; never a predictor.,0,Not standardized
+p2_lyrics_revised,String,restricted input,see definition,Frozen revised natural lyric text including lines; used only for training-fold text representation.,0,Not standardized
+danceability_median,Float64,audio predictor,source scale,Median across accepted candidate tracks; source numeric scale.,0,Training median then training StandardScaler
+energy_median,Float64,audio predictor,source scale,Median across accepted candidate tracks; source numeric scale.,0,Training median then training StandardScaler
+loudness_median,Float64,audio predictor,dB,Median across accepted candidate tracks; source numeric scale.,0,Training median then training StandardScaler
+speechiness_median,Float64,audio predictor,source scale,Median across accepted candidate tracks; source numeric scale.,0,Training median then training StandardScaler
+acousticness_median,Float64,audio predictor,source scale,Median across accepted candidate tracks; source numeric scale.,0,Training median then training StandardScaler
+instrumentalness_median,Float64,audio predictor,source scale,Median across accepted candidate tracks; source numeric scale.,0,Training median then training StandardScaler
+liveness_median,Float64,audio predictor,source scale,Median across accepted candidate tracks; source numeric scale.,0,Training median then training StandardScaler
+valence_median,Float64,audio predictor,source scale,Median across accepted candidate tracks; source numeric scale.,0,Training median then training StandardScaler
+tempo_median,Float64,audio predictor,BPM,Median across accepted candidate tracks; source numeric scale.,0,Training median then training StandardScaler
+duration_ms_median,Float64,audio predictor,milliseconds,Median across accepted candidate tracks; source numeric scale.,0,Training median then training StandardScaler
+p2_log_word_count,Float64,lyric predictor,see definition,Natural log(1 + whitespace token count) on revised text.,0,Training median then training StandardScaler
+p2_line_repetition,Float64,lyric predictor,see definition,(Nonblank lines - distinct casefolded whitespace-collapsed lines)/nonblank lines; punctuation retained.,0,Training median then training StandardScaler
+p2_sentiment,Float64,lyric predictor,see definition,"VADER compound per nonblank line, weighted by whitespace word counts.",0,Training median then training StandardScaler
+cumulative_mean_sd,Float64,lyric predictor,see definition,Population SD of cumulative word-weighted sentiment means; equal endpoint weight.,0,Training median then training StandardScaler
+fold,Int64,split,see definition,Frozen held-out fold 1 through 5; not a predictor.,0,Not standardized
+group,Int64,split,see definition,Existing complete-credit/text connected component; not a predictor.,0,Not standardized
+fold_specific_NMF_1,Float64 derived per fold,lyric predictor,nonnegative activation,Training-fold NMF score; not a database-wide column and not comparable by index across folds.,0,Training median then training StandardScaler
+fold_specific_NMF_2,Float64 derived per fold,lyric predictor,nonnegative activation,Training-fold NMF score; not a database-wide column and not comparable by index across folds.,0,Training median then training StandardScaler
+fold_specific_NMF_3,Float64 derived per fold,lyric predictor,nonnegative activation,Training-fold NMF score; not a database-wide column and not comparable by index across folds.,0,Training median then training StandardScaler
+fold_specific_NMF_4,Float64 derived per fold,lyric predictor,nonnegative activation,Training-fold NMF score; not a database-wide column and not comparable by index across folds.,0,Training median then training StandardScaler
+fold_specific_NMF_5,Float64 derived per fold,lyric predictor,nonnegative activation,Training-fold NMF score; not a database-wide column and not comparable by index across folds.,0,Training median then training StandardScaler
+fold_specific_NMF_6,Float64 derived per fold,lyric predictor,nonnegative activation,Training-fold NMF score; not a database-wide column and not comparable by index across folds.,0,Training median then training StandardScaler
+fold_specific_NMF_7,Float64 derived per fold,lyric predictor,nonnegative activation,Training-fold NMF score; not a database-wide column and not comparable by index across folds.,0,Training median then training StandardScaler
+fold_specific_NMF_8,Float64 derived per fold,lyric predictor,nonnegative activation,Training-fold NMF score; not a database-wide column and not comparable by index across folds.,0,Training median then training StandardScaler
+fold_specific_NMF_9,Float64 derived per fold,lyric predictor,nonnegative activation,Training-fold NMF score; not a database-wide column and not comparable by index across folds.,0,Training median then training StandardScaler
+fold_specific_NMF_10,Float64 derived per fold,lyric predictor,nonnegative activation,Training-fold NMF score; not a database-wide column and not comparable by index across folds.,0,Training median then training StandardScaler
